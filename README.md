@@ -1,5 +1,11 @@
 # The Modern JavaScript Tutorial in Persian (Farsi)
 
+> **مشارکت ایران‌دیزاینر در ترجمهٔ فارسی**
+>
+> [درس «بارگذاری اسکریپت‌ها با `async` و `defer`»](https://github.com/irandesigner/fa.javascript.info/blob/c237afd0df1bca9da546a1e02fcac09b29b2bec5/2-ui/5-loading/02-script-async-defer/article.md) همراه با پیام‌های فارسی نمونه‌ها در [درخواست ادغام شمارهٔ ۴۷۲](https://github.com/javascript-tutorial/fa.javascript.info/pull/472) برای بازبینی ارسال شده است.
+>
+> برای یک نمونهٔ عملی از آزمودن صفحهٔ فرود با اسکریپت‌های آمارگیری و تبلیغات فعال، [راهنمای سنجش سرعت فروشگاه ایران‌دیزاینر](https://irandesigner.com/blog/ecommerce-site-speed-audit-before-advertising/) را ببینید.
+
 This repository hosts the translation of <https://javascript.info> in Persian (Farsi).
 
 **Got a question to ask? feel free to ask in our Telegram group: [t.me/javascriptFa](https://t.me/javascriptFa)**
